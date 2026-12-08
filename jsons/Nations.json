@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Fury",
+    "leaderName": "Furie Suprême",
+    "style": "Barbarians",
+    "outerColor": [165, 15, 25],
+    "innerColor": [255, 235, 210],
+    "favoredReligion": "Tengriism",
+    "startIntroPart1": "Les tambours des Fury résonnent déjà sur le monde.",
+    "startIntroPart2": "Écrasez chaque cité qui ose se dresser sur votre route.",
+    "declaringWar": "Votre empire va brûler.",
+    "attacked": "Vous venez de signer votre arrêt de mort.",
+    "defeated": "La fureur ne s'éteint jamais vraiment...",
+    "introduction": "Je dirige les Fury. Pliez ou disparaissez.",
+    "neutralHello": "Parlez vite.",
+    "hateHello": "Qu'est-ce que vous voulez encore ?",
+    "tradeRequest": "Acceptez cet accord avant que je change d'avis.",
+    "cities": [
+      "Citadelle de Rage",
+      "Forge-Tempête",
+      "Bastion Cendre",
+      "Flèche d'Acier",
+      "Fosse Rouge",
+      "Vortex",
+      "Brise-Crâne",
+      "Gueule de Fer",
+      "Tour Écarlate",
+      "Hurlevent"
+    ],
+    "uniques": [
+      "[+100 Production, +100 Food, +100 Science, +100 Gold, +100 Culture, +50 Happiness] [in all cities]",
+      "[+100%] Strength for all [Military] units",
+      "[+3] Movement for all [Military] units",
+      "All units heal [+50] HP per turn",
+      "No movement cost to pillage"
+    ]
+  }
+]
