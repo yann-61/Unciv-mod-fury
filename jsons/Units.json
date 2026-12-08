@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Berserker Furieux",
+    "unitType": "Sword",
+    "replaces": "Warrior",
+    "uniqueTo": "Fury",
+    "movement": 8,
+    "strength": 85,
+    "cost": 5,
+    "upgradesTo": "Swordsman",
+    "obsoleteTech": "Gunpowder",
+    "uniques": [
+      "[+1] additional attacks per turn",
+      "Can move after attacking",
+      "Heals [50] damage if it kills a unit",
+      "Ignores terrain cost",
+      "[+50%] Strength vs [City]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Unité unique des Fury remplaçant le Guerrier. Rapide, brutale et capable d'enchaîner les attaques sans relâche."
+      }
+    ]
+  }
+]
